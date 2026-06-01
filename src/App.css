@@ -1,38 +1,38 @@
-.App {
-  text-align: center;
+* {
+  font-family: 'Georgia', 'Times New Roman', serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  background-color: #333333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.navbar {
+  background-color: #333333;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.navbar .inner-logo {
+  color: #ffffff;
 }
 
-.App-link {
-  color: #61dafb;
+.label {
+  color: #ffffff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.slider .carousel-inner .inner-caption {
+  opacity: 0.8;
+}
+
+.menu .inner-menu .bg-warning {
+  background-color: #FAFE04 !important;
+}
+
+/* Màu cam/vàng đặc trưng cho phần giá tiền */
+.text-warning-custom {
+  color: #ff9800;
+}
+.btn-dark-custom {
+  background-color: #343a40;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
 }
